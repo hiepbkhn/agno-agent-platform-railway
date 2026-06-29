@@ -8,3 +8,7 @@ chat:
       - "What agents are available in this project?"
       - "How does the database connection work?"
       - "Walk me through the main entry point"
+    erd-generator:
+      - "Generate an ERD for https://docs.agno.com"
+      - "Fetch https://fastapi.tiangolo.com and create an entity-relationship diagram from its API reference"
+      - "Read https://docs.agno.com/llms.txt and produce an ERD of the core concepts"
