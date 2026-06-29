@@ -21,6 +21,7 @@ def fetch_url(url: str) -> str:
             text = response.text
 
             import re
+
             text = re.sub(r"<[^>]+>", " ", text)
             text = re.sub(r"\s+", " ", text).strip()
 
