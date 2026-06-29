@@ -11,7 +11,7 @@
 #    Prerequisites:
 #      - Railway CLI installed
 #      - Logged in via `railway login`
-#      - OPENAI_API_KEY set in environment (or .env / .env.production)
+#      - NVIDIA_API_KEY set in environment (or .env / .env.production)
 #
 ############################################################################
 
@@ -84,8 +84,8 @@ if ! command -v railway &> /dev/null; then
     exit 1
 fi
 
-if [[ -z "$OPENAI_API_KEY" ]]; then
-    echo "OPENAI_API_KEY not set. Add to .env (or .env.production) or export it."
+if [[ -z "$NVIDIA_API_KEY" ]]; then
+    echo "NVIDIA_API_KEY not set. Add to .env (or .env.production) or export it."
     exit 1
 fi
 
@@ -125,7 +125,7 @@ RAILWAY_VARS=(
     -v "DB_DRIVER=postgresql+psycopg"
     -v "WAIT_FOR_DB=True"
     -v "PORT=8000"
-    -v "OPENAI_API_KEY=${OPENAI_API_KEY}"
+    -v "NVIDIA_API_KEY=${NVIDIA_API_KEY}"
 )
 [[ -n "$PARALLEL_API_KEY" ]] && RAILWAY_VARS+=(-v "PARALLEL_API_KEY=${PARALLEL_API_KEY}")
 

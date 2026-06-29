@@ -5,9 +5,9 @@ App Settings
 Shared runtime objects for the platform.
 """
 
-from agno.models.openai import OpenAIResponses
+from agno.models.nvidia import Nvidia
 
 
-def default_model() -> OpenAIResponses:
+def default_model() -> Nvidia:
     """Fresh model instance per agent — avoids shared-state footguns."""
-    return OpenAIResponses(id="gpt-5.4-nano")
+    return Nvidia(id="openai/gpt-oss-20b", base_url="https://integrate.api.nvidia.com/v1")

@@ -30,7 +30,7 @@ cd agent-platform
 
 # Configure credentials
 cp example.env .env
-# Open .env and set OPENAI_API_KEY
+# Open .env and set NVIDIA_API_KEY
 
 # Run the platform on docker
 docker compose up -d --build
@@ -270,7 +270,7 @@ See [Agno tools](https://docs.agno.com/tools/toolkits?utm_source=github&utm_medi
 
 | Variable | Required | Default | Description |
 |----------|----------|---------|-------------|
-| `OPENAI_API_KEY` | yes | none | OpenAI key for models and embeddings. |
+| `NVIDIA_API_KEY` | yes | none | NVIDIA key for models and embeddings. |
 | `RUNTIME_ENV` | no | `prd` | `dev` enables hot-reload and disables JWT. Compose sets this to `dev` for local. |
 | `JWT_VERIFICATION_KEY` | prd | none | Public key from os.agno.com. Required when `RUNTIME_ENV=prd`. |
 | `AGENTOS_URL` | no | `http://127.0.0.1:8000` | Scheduler base URL. Set to your Railway domain in production. |
